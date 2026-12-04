@@ -6,7 +6,7 @@ $message = $_POST["message"] ?? '';
 function printError($field, $error) {
     $safeId = htmlspecialchars($field, ENT_QUOTES, 'UTF-8');
     $safeError = htmlspecialchars($error, ENT_QUOTES, 'UTF-8');
-    echo "<p id='{$safeId}-error' class='error' role='alert'>{$safeError}</p>";
+    echo "<p id='{$safeId}-error' class='contact-confirmation__error' role='alert'>{$safeError}</p>";
 }
 ?>
 <!DOCTYPE html>
@@ -21,30 +21,39 @@ function printError($field, $error) {
     <script src="js/script.js" defer></script>
   </head>
   <body>
-    <a class="skip__link" href="#main">Hoppa till innehåll!</a>
+    <a class="skip-link" href="#main">Hoppa till innehåll!</a>
 
-    <header class="header">
+    <header class="site-header">
       <!--Huvudmeny-->
-      <nav class="nav" aria-label="Huvudmeny">
-      <img
-        class="barbie-logo"
-        src="images/Logo_barbie.png"
-        alt="Barbies Logga"
-      />
-        <ul class="nav__list">
-          <li class="nav__item"><a class="nav__link" href="index-grupp27.html">Hem</a></li>
-          <li class="nav__item"><a class="nav__link" href="subpages/about-grupp27.html">Om mig</a></li>
-          <li class="nav__item"><a class="nav__link" href="subpages/competencies-grupp27.html">Kompetenser</a></li>
-          <li class="nav__item"><a class="nav__link" href="subpages/projects-grupp27.html">Projekt</a></li>
-          <li class="nav__item"><a class="nav__link" href="subpages/education-grupp27.html">Utbildning</a></li>
-          <li class="nav__item"><a class="nav__link" href="subpages/contact-grupp27.html">Kontakt</a></li>
-          <li class="nav__item"><a class="nav__link" href="subpages/resume-grupp27.html">CV</a></li>
+      <nav class="main-nav" aria-label="Huvudmeny">
+        <ul class="main-nav__list">
+          <li class="main-nav__item">
+            <a class="main-nav__link" href="index-grupp27.html">Hem</a>
+          </li>
+          <li class="main-nav__item">
+            <a class="main-nav__link" href="subpages/about-grupp27.html">Om mig</a>
+          </li>
+          <li class="main-nav__item">
+            <a class="main-nav__link" href="subpages/competencies-grupp27.html">Kompetenser</a>
+          </li>
+          <li class="main-nav__item">
+            <a class="main-nav__link" href="subpages/projects-grupp27.html">Projekt</a>
+          </li>
+          <li class="main-nav__item">
+            <a class="main-nav__link" href="subpages/education-grupp27.html">Utbildning</a>
+          </li>
+          <li class="main-nav__item">
+            <a class="main-nav__link" href="subpages/contact-grupp27.html">Kontakt</a>
+          </li>
+          <li class="main-nav__item">
+            <a class="main-nav__link" href="subpages/resume-grupp27.html">CV</a>
+          </li>
         </ul>
       </nav>
     </header>
-    <main id="main" class="main">
-        <section class="contact__confirmation" aria-labelledby="form-confirmation-heading">
-            <h1 class="contact__confirmation__heading" id="form-confirmation-heading">Kontaktbekräftelse</h1>
+    <main id="main">
+        <section class="contact-confirmation" aria-labelledby="form-confirmation-heading">
+            <h1 class="page-title" id="form-confirmation-heading">Kontaktbekräftelse</h1>
             <?php if ($name === ''): ?>
                 <?php printError('name', 'Du måste fylla i ditt namn!'); ?>
                 <p><a href="subpages/contact-grupp27.html">Går tillbaka till kontaktformuläret.</a></p>
@@ -63,8 +72,8 @@ function printError($field, $error) {
             <?php endif; ?>
             </section>
      </main>
-    <footer class="footer">
-      <p class="footer__text">
+    <footer class="site-footer">
+      <p class="site-footer__text">
         &copy; 2026 Barbara Millicent Roberts & Grupp 27
       </p>
     </footer>
