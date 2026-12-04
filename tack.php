@@ -68,6 +68,7 @@ function printError($field, $error) {
                 <p>Namn: <?php echo htmlspecialchars($name, ENT_QUOTES, 'UTF-8'); ?></p>
                 <p>E-post: <?php echo htmlspecialchars($email, ENT_QUOTES, 'UTF-8'); ?></p>
                 <p>Meddelande: <?php echo htmlspecialchars($message, ENT_QUOTES, 'UTF-8'); ?></p>
+
             <?php endif; ?>
             </section>
      </main>
