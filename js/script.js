@@ -3,7 +3,6 @@ const actions = { // Skapar objektet som heter actions.
         const statusTarget = document.querySelector('[data-js-target="form-message"]'); //hittar HTML-elementet med attribut data-js-target="form-message"
         //Här kan man lägga till ytterligare funktion, just nu hittas bara elementet men inget mer görs.
     },
-
     'print-resume'() { //här sker en tydligare funktion än för "submit-form eftersom vi även ändrar textinnehållet"
         const confirmationTarget = document.querySelector('[data-js-target="resume-confirmation"]'); // Letar efter attributet data-js-target="resume-confirmation"
         if (confirmationTarget) { // Kontrollerar att HTML-elementet finns

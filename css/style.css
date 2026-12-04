@@ -1,43 +1,14 @@
 /* CSS är ordnad inom respektive kategorier i alfabetisk ordning. Ha kvar det så! */
 
-<<<<<<< HEAD
 /*General*/
 .barbie-logo__image {
-=======
-/* GENERAL */
-
-.barbie-logo {
->>>>>>> 57cc8ae463e2d565cff7db6e8d77d9a284e62ec4
   display: block;
   width: 100%;
   max-width: 240px;
   height: auto;
   margin-right: auto;
 }
-<<<<<<< HEAD
 .page-title {
-=======
-.skip__link {
-}
-.header {
-}
-.nav {
-}
-.nav__item {
-}
-.nav__link {
-}
-
-.nav__list {
-    display: flex;
-    gap: 10px; /*Mellanrummet mellan alla länkar*/
-    flex-direction: column; /*Gör att de ligger lodrätt*/
-    padding: 0; /* Tar bort mellanrummet till vänster */
-}
-.main {
-}
-.main__title {
->>>>>>> 57cc8ae463e2d565cff7db6e8d77d9a284e62ec4
 }
 .skip-link {
 }
@@ -64,12 +35,7 @@
 .site-header {
 }
 
-<<<<<<< HEAD
 /*about*/
-=======
-
-/* ABOUT */
->>>>>>> 57cc8ae463e2d565cff7db6e8d77d9a284e62ec4
 .about {
 }
 .about__img {
@@ -91,44 +57,29 @@
 }
 .competencies__table {
 }
-.competencies__table--body {
+.competencies__table-body {
 }
-.competencies__table--caption {
+.competencies__table-caption {
 }
-.competencies__table--cell {
+.competencies__table-cell {
 }
-<<<<<<< HEAD
 .competencies__table-cell--head {
 }
 .competencies__table-cell--rowhead {
-=======
-.competencies__table--cellhead {
->>>>>>> 57cc8ae463e2d565cff7db6e8d77d9a284e62ec4
 }
-.competencies__table--head {
+.competencies__table-head {
 }
-.competencies__table--row {
+.competencies__table-row {
 }
-<<<<<<< HEAD
-=======
-.competencies__table--rowhead {
-}
->>>>>>> 57cc8ae463e2d565cff7db6e8d77d9a284e62ec4
 
 /*contact*/
 .contact {
 }
 .contact-form {
 }
-<<<<<<< HEAD
 .contact-form__button {
 }
 .contact-form__error {
-=======
-.contact__form--box {
-}
-.contact__form--message {
->>>>>>> 57cc8ae463e2d565cff7db6e8d77d9a284e62ec4
 }
 .contact-form__message {
 }
@@ -143,7 +94,6 @@
 .contact__link--instagram {
 }
 .contact__link--linkedin {
-<<<<<<< HEAD
 }
 .contact__link--telephone {
 }
@@ -152,22 +102,6 @@
   gap: 10px; /*Mellanrummet mellan alla länkar*/
   flex-direction: column; /*Gör att de ligger lodrätt*/
   padding: 0; /* Tar bort mellanrummet till vänster */
-=======
-}
-.contact__list {
-  display: flex;
-  gap: 10px;/*Mellanrummet mellan alla länkar*/
-  flex-direction: column; /*Gör att de ligger lodrätt*/
-  padding: 0; /* Tar bort mellanrummet till vänster */
-}
-.contact__list--item {
-}
-.contact__manager {
-}
-.contact__mattel {
->>>>>>> 57cc8ae463e2d565cff7db6e8d77d9a284e62ec4
-}
-.contact__phone{
 }
 .contact__subtitle {
 }
@@ -233,7 +167,6 @@
 }
 .resume-education-card {
 }
-<<<<<<< HEAD
 .resume-education-card__date {
 }
 .resume-education-card__meta {
@@ -243,17 +176,6 @@
 .resume-education-card__school {
 }
 .resume-education-card__title {
-=======
-.resume__education--date {
-}
-.resume__education--meta {
-  margin-left: 40px;
-  margin-top: 0;
-}
-.resume__education--school {
-}
-.resume__education--title {
->>>>>>> 57cc8ae463e2d565cff7db6e8d77d9a284e62ec4
   margin: 0.25rem;
 }
 .resume-education__subtitle {
