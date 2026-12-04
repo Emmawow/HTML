@@ -1,91 +1,89 @@
-/* ------------------------------------ INFO ------------------------------------ */
 /* CSS är ordnad inom respektive kategorier i alfabetisk ordning. Ha kvar det så! */
 
-/* GENERAL */
-
-.barbie-logo {
+/*General*/
+.barbie-logo__image {
   display: block;
   width: 100%;
   max-width: 240px;
   height: auto;
   margin-right: auto;
 }
-.skip__link {
+.page-title {
 }
-.header {
+.skip-link {
 }
-.nav {
+/*header*/
+.main-nav {
 }
-.nav__item {
+.main-nav__item {
 }
-.nav__link {
+.main-nav__link {
+}
+.main-nav__list {
+  display: flex;
+  gap: 10px; /*Mellanrummet mellan alla länkar*/
+  flex-direction: column; /*Gör att de ligger lodrätt*/
+  padding: 0; /* Tar bort mellanrummet till vänster */
+}
+.subpage-link {
+}
+.subpage-title {
+}
+/*index*/
+.page-title {
+}
+.site-header {
 }
 
-.nav__list {
-    display: flex;
-    gap: 10px; /*Mellanrummet mellan alla länkar*/
-    flex-direction: column; /*Gör att de ligger lodrätt*/
-    padding: 0; /* Tar bort mellanrummet till vänster */
-}
-.main {
-}
-.main__title {
-}
-.main__subtitle {
-}
-.footer {
-}
-.footer__text {
-}
-
-
-/* ABOUT */
+/*about*/
 .about {
-}
-.about__title {
-}
-.about__text {
 }
 .about__img {
   width: 100%;
   max-width: 240px;
   height: auto;
 }
+.about__subtitle {
+}
+.about__text {
+}
 
-/* COMPETENCIES */
+/*compentencies*/
 .competencies {
 }
-.competencies__heading {
+.competencies__subtitle {
 }
-.competencies__intro {
+.competencies__text {
 }
 .competencies__table {
 }
-.competencies__table--body {
+.competencies__table-body {
 }
-.competencies__table--caption {
+.competencies__table-caption {
 }
-.competencies__table--cell {
+.competencies__table-cell {
 }
-.competencies__table--cellhead {
+.competencies__table-cell--head {
 }
-.competencies__table--head {
+.competencies__table-cell--rowhead {
 }
-.competencies__table--row {
+.competencies__table-head {
 }
-.competencies__table--rowhead {
+.competencies__table-row {
 }
 
-/* CONTACT */
-.contact__button {
+/*contact*/
+.contact {
 }
-.contact__form {
+.contact-form {
 }
-.contact__form--box {
+.contact-form__button {
 }
-.contact__form--message {
+.contact-form__error {
 }
-.contact__group {
+.contact-form__message {
+}
+.contact__item {
 }
 .contact__link {
 }
@@ -97,66 +95,58 @@
 }
 .contact__link--linkedin {
 }
+.contact__link--telephone {
+}
 .contact__list {
   display: flex;
-  gap: 10px;/*Mellanrummet mellan alla länkar*/
+  gap: 10px; /*Mellanrummet mellan alla länkar*/
   flex-direction: column; /*Gör att de ligger lodrätt*/
   padding: 0; /* Tar bort mellanrummet till vänster */
 }
-.contact__list--item {
-}
-.contact__manager {
-}
-.contact__mattel {
-}
-.contact__phone{
-}
 .contact__subtitle {
 }
-.contact__text {
-}
 
-/* EDUCATION */
+/*education*/
 .education {
 }
-.education__item {
+.education-card {
 }
-.education__school {
+.education-card__description {
 }
-.education__period {
-}
-.education__description {
-}
-.education__img {
+.education-card__img {
   width: 100%;
   max-width: 240px;
   height: auto;
 }
+.education-card__period {
+}
+.education-card__school {
+}
 
-/* PROJECTS */
+/*projects*/
+.project-card {
+}
+.project-card__text {
+}
+.project-card__title {
+}
 .projects {
 }
-.project {
-}
-.project__title {
-}
-.project__text {
-}
 
-/* RESUME */
-.job {
+/*resume*/
+.job-card {
 }
-.job__company {
+.job-card__company {
 }
-.job__date {
+.job-card__date {
 }
-.job__meta {
+.job-card__meta {
 }
-.job__task {
+.job-card__task {
 }
-.job__tasks {
+.job-card__tasks {
 }
-.job__title {
+.job-card__title {
 }
 .languages {
   display: grid;
@@ -173,22 +163,32 @@
 }
 .resume {
 }
-.resume__button {
+.resume-education {
 }
-.resume__education {
+.resume-education-card {
 }
-.resume__education--date {
+.resume-education-card__date {
 }
-.resume__education--meta {
+.resume-education-card__meta {
   margin-left: 40px;
   margin-top: 0;
 }
-.resume__education--school {
+.resume-education-card__school {
 }
-.resume__education--title {
+.resume-education-card__title {
   margin: 0.25rem;
 }
-.resume__heading {
+.resume-education__subtitle {
+}
+.resume-job {
+}
+.resume-job__subtitle {
+}
+.resume-language {
+}
+.resume-language__subtitle {
+}
+.resume__button {
 }
 .resume__img {
   display: block;
@@ -197,10 +197,16 @@
   height: auto;
   margin-top: 20px;
 }
-.resume__section {
+.resume__subtitle {
 }
-/* TACK */
-.contact__confirmation {
+/*tack.php*/
+.contact-confirmation {
 }
-.contact__confirmation__heading {
+.contact-confirmation__error {
+}
+
+/*footer*/
+.site-footer {
+}
+.site-footer__text {
 }
