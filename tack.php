@@ -22,7 +22,7 @@ function printError($field, $error) {
   </head>
   <body>
     <a class="skip-link" href="#main">Hoppa till innehåll!</a>
-
+    <img class="barbie-logo__image" src="images/Logo_barbie.png" alt="Barbies Logga" />
     <header class="site-header">
       <!--Huvudmeny-->
       <nav class="main-nav" aria-label="Huvudmeny">
